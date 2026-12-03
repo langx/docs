@@ -54,6 +54,12 @@ gives.
 - Too many wrong tries in a row and the app asks you to wait before trying
   again.
 
+## A gift from a friend
+
+Somebody who pays for Pro can give one person a week of Pro each month, picked
+from the people they talk to. You'll get a message from **@langx** saying who
+it is from. It costs neither of you anything.
+
 ## Gifts from us
 
 Now and then the LangX team gives someone Pro as a thank-you. It arrives as a

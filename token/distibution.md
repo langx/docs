@@ -148,8 +148,8 @@ starts on 1,000 — the 750 plus the 250 every account starts with.
 **Nothing is paid for signing up.** The award waits until the person you
 invited has had a real conversation — both sides writing — with somebody other
 than you, because a reward for creating an account is a reward for creating
-accounts. And the plan bonus does not make tokens buyable: the person who pays
-gets nothing for paying, and money never buys tokens for whoever spent it.
+accounts. The plan bonus goes to the person who invited, never to the person
+who pays.
 
 You are paid for up to **10 invites a month**. Past that, the person you
 invited still gets their 750, and that invite pays you nothing.
@@ -157,6 +157,14 @@ invited still gets their 750, and that invite pays you nothing.
 Invites also earn Pro: each person you invite who has a real conversation gets
 a week of it, and so do you, up to 12 weeks a year for you. See
 [Getting Pro Free](../library/free-pro.md).
+
+## Paying for Pro
+
+While you pay for Pro, **1,500 tokens** are added at the start of each month.
+Only a plan bought in the App Store, Google Play or on the web counts, and only
+once its free week is over — free Pro from a streak, an invite or a gift earns
+none. These tokens are yours to spend, but they count on **no leaderboard**:
+money never moves anybody up a table.
 
 ## The hourly gift
 

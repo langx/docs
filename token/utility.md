@@ -139,8 +139,9 @@ app. Keeping the sinks cosmetic — or, in the case of a filled-in day, keeping 
 inside the streak's own rules — is what lets the token economy be generous
 without undermining the thing that funds it.
 
-For the same reason there is no way to buy tokens, send them to another member,
-or take them out of the app. See [LangX Token](token.md).
+For the same reason there is no way to buy tokens on their own, send them to
+another member, or take them out of the app. A paid Pro plan adds 1,500 a month,
+and those never count on a leaderboard. See [LangX Token](token.md).
 
 ## Spending does not cost you your rank
 

@@ -26,7 +26,9 @@ This matters more than the wording, so it is worth stating without hedging:
   offers it, you can spend your own tokens on a sticker pack for someone you
   talk to; that buys them the pack and moves no tokens, so their balance does
   not change.
-- **Not purchasable.** There is no way to buy tokens, with money or anything else.
+- **Not sold on its own.** There is no way to buy tokens by themselves. The one
+  way money brings any is a paid Pro plan, which adds 1,500 at the start of each
+  month. They are spendable like any others, and they count on no leaderboard.
 - **Not withdrawable.** It does not leave the app.
 - **Not tradable, not staked, not listed.** There is no exchange, no market and
   no marketplace, and none is planned.
